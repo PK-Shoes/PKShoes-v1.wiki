@@ -7,7 +7,7 @@
 # Overview
 A webapp that helps traceur and freerunners choose what shoes best fit their needs for parkour and freerunning.
 
-<a name="overview"/>
+<a name="fingerpost"/>
 
 # Fingerpost
 * Project Backlog: https://trello.com/b/Onbsm46N/pkshoes-v1 
